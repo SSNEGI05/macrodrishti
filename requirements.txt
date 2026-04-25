@@ -1,0 +1,23 @@
+# MacroDrishti — Macro Economic Data Terminal
+# Install: pip install -r requirements.txt
+
+# === Core Framework ===
+dash==2.18.2
+dash-bootstrap-components==1.6.0
+plotly==5.24.1
+
+# === Data Fetching ===
+yfinance==0.2.51
+fredapi==0.5.2
+wbgapi==1.0.12
+requests==2.32.3
+
+# === Data Processing ===
+pandas==2.2.3
+numpy==1.26.4
+
+# === Caching / Storage ===
+pyarrow==18.1.0
+
+# === Deployment (Hugging Face Spaces) ===
+gunicorn==23.0.0

@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cached data files (re-fetchable)
+data/*.parquet
+data/*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Distribution
+*.egg-info/
+dist/
+build/
